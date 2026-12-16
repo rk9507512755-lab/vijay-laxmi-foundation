@@ -164,6 +164,12 @@ h1 .english { margin-top: .1em; font-size: clamp(1.45rem, 3.15vw, 3rem); font-we
 .contact-list dd { color: var(--muted); }
 .contact-list a { color: var(--green-text); font-weight: 500; text-underline-offset: 3px; }
 .contact-list a:hover { color: var(--navy); }
+.social { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.social svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.social-list { gap: .5rem 1.5rem; margin-top: .25rem; }
+.social-list a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
+.btn-icon { width: 20px; height: 20px; margin-right: .6rem; fill: currentColor; flex: none; }
+.form-note { margin-top: -.35rem; font-size: 1rem; line-height: 1.5; color: var(--muted); }
 .contact-form { display: grid; gap: 1.15rem; }
 .field > span { display: block; margin-bottom: .3rem; font-size: 1.0625rem; font-weight: 500; }
 .field input, .field select, .field textarea {
@@ -195,7 +201,10 @@ h1 .english { margin-top: .1em; font-size: clamp(1.45rem, 3.15vw, 3rem); font-we
 .footer a { text-decoration: none; }
 .footer a:hover { color: var(--green-text); text-decoration: underline; text-underline-offset: 3px; }
 .footer address { font-style: normal; }
-.footer-bottom { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.social-icons { gap: .5rem; }
+.footer .social-icons a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; color: var(--navy); background: var(--white); transition: background-color .2s, border-color .2s, color .2s; }
+.footer .social-icons a:hover { background: var(--navy); border-color: var(--navy); color: var(--white); }
 
 /* ---------- Smaller screens ---------- */
 /* Wide or short screens: lift the photo so the front row's faces stay in view */
