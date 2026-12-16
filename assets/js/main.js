@@ -33,16 +33,20 @@
   function paint() {
     ticking = false;
     var y = window.scrollY, vh = window.innerHeight;
+    if (calm) { body.classList.toggle('scrolled', y > 24); return; }
+    /* read every size first, then write: mixing the two makes the browser redo layout for each photo */
+    var heroH = hero.offsetHeight;
+    var frames = drifting.map(function (el) { return el.getBoundingClientRect(); });
+    var boxes = steps.map(function (el) { return el.getBoundingClientRect(); });
+
     body.classList.toggle('scrolled', y > 24);
-    if (calm) return;
-    if (y < hero.offsetHeight) hero.style.setProperty('--p', Math.max(0, y / hero.offsetHeight).toFixed(4));
-    drifting.forEach(function (el) {
-      var r = el.getBoundingClientRect();
+    if (y < heroH) hero.style.setProperty('--p', Math.max(0, y / heroH).toFixed(4));
+    drifting.forEach(function (el, i) {
+      var r = frames[i];
       if (r.bottom < -100 || r.top > vh + 100) return;
       var d = ((r.top + r.height / 2) - vh / 2) / ((vh + r.height) / 2);
       el.style.setProperty('--drift', (-Math.max(-1, Math.min(1, d))).toFixed(4));
     });
-    var boxes = steps.map(function (el) { return el.getBoundingClientRect(); });
     steps.forEach(function (el, i) {
       var r = boxes[i], next = boxes[i + 1];
       if (stacked.matches) {
@@ -57,6 +61,14 @@
   window.addEventListener('resize', requestPaint);
   paint();
   setTimeout(function () { root.classList.add('intro-done'); }, 3000);   // the headline can never stay hidden
+
+  /* the slow "breathing" photos only move while they are on screen */
+  if ('IntersectionObserver' in window) {
+    var breathing = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle('offscreen', !en.isIntersecting); });
+    });
+    document.querySelectorAll('.hero-photo, .join-photo').forEach(function (el) { breathing.observe(el); });
+  }
 
   /* ---------- things arrive as you reach them ---------- */
   if (!calm && 'IntersectionObserver' in window) {

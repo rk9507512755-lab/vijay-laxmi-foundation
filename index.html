@@ -16,8 +16,10 @@
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@500&family=Anek+Latin:wght@400..700&family=Rozha+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=24">
+  <!-- Fonts load without holding up the page; text shows in the system font for a moment if they are slow -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700&amp;family=Rozha+One&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..700&amp;family=Rozha+One&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="assets/css/style.css?v=25">
   <script>
     // Opening motion only when the page is on screen and the visitor has not asked for less movement
     if (document.visibilityState === 'visible' && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro');
@@ -51,7 +53,7 @@
 <header class="site-header" id="top">
   <div class="wrap header-row">
     <a class="brand" href="#top" aria-label="Vijay Laxmi Foundation, home">
-      <img src="assets/images/logo.jpg" alt="" width="52" height="52">
+      <img src="assets/images/logo-160.webp" alt="" width="52" height="52">
       <span>Vijay Laxmi <br>Foundation</span>
     </a>
     <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
@@ -97,8 +99,8 @@
         </div>
       </div>
       <div class="pair">
-        <div class="frame pair-wide" style="--focus: 50% 60%"><img src="assets/images/photos/two-women-field-1600.webp" srcset="assets/images/photos/two-women-field-800.webp 800w, assets/images/photos/two-women-field-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 780px" alt="Two women in sarees laughing together beside a paddy field" width="1600" height="1067" loading="lazy"></div>
-        <div class="frame pair-tall" style="--focus: 44% 50%"><img src="assets/images/photos/smiling-woman-1200.webp" srcset="assets/images/photos/smiling-woman-640.webp 640w, assets/images/photos/smiling-woman-1200.webp 1200w" sizes="(max-width: 760px) 60vw, 380px" alt="A smiling woman in a green saree standing in a field" width="1600" height="1067" loading="lazy"></div>
+        <div class="frame pair-wide" style="--focus: 50% 60%"><img src="assets/images/photos/two-women-field-1600.webp" srcset="assets/images/photos/two-women-field-800.webp 800w, assets/images/photos/two-women-field-1200.webp 1200w, assets/images/photos/two-women-field-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 780px" alt="Two women in sarees laughing together beside a paddy field" width="1600" height="1067" loading="lazy" decoding="async"></div>
+        <div class="frame pair-tall" style="--focus: 44% 50%"><img src="assets/images/photos/smiling-woman-1200.webp" srcset="assets/images/photos/smiling-woman-640.webp 640w, assets/images/photos/smiling-woman-1200.webp 1200w" sizes="(max-width: 760px) 60vw, 380px" alt="A smiling woman in a green saree standing in a field" width="1600" height="1067" loading="lazy" decoding="async"></div>
       </div>
       <div class="values" data-reveal>
         <div>
@@ -126,28 +128,28 @@
             <h3>Quality education for all</h3>
             <p>Opening doors through learning, scholarships and support, so that no child is left behind.</p>
           </div>
-          <div class="frame step-photo" style="--focus: 62% 50%"><img src="assets/images/photos/classroom-1800.webp" srcset="assets/images/photos/classroom-1080.webp 1080w, assets/images/photos/classroom-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="Schoolboys raising their hands in a classroom" width="1600" height="900" loading="lazy"></div>
+          <div class="frame step-photo" style="--focus: 62% 50%"><img src="assets/images/photos/classroom-1800.webp" srcset="assets/images/photos/classroom-1080.webp 1080w, assets/images/photos/classroom-1400.webp 1400w, assets/images/photos/classroom-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="Schoolboys raising their hands in a classroom" width="1600" height="900" loading="lazy" decoding="async"></div>
         </article>
         <article class="step">
           <div class="step-text">
             <h3>Better healthcare facilities</h3>
             <p>Working for access to medical help, health awareness and care for those who need it most.</p>
           </div>
-          <div class="frame step-photo warm" style="--focus: 43% 50%"><img src="assets/images/photos/doctor-care-1900.jpg" srcset="assets/images/photos/doctor-care-1080.jpg 1080w, assets/images/photos/doctor-care-1900.jpg 1900w" sizes="(max-width: 900px) 120vw, 1300px" alt="A doctor listening to an elderly man’s heartbeat, her hand on his shoulder" width="1900" height="1069" loading="lazy"></div>
+          <div class="frame step-photo warm" style="--focus: 43% 50%"><img src="assets/images/photos/doctor-care-1900.webp" srcset="assets/images/photos/doctor-care-1080.webp 1080w, assets/images/photos/doctor-care-1400.webp 1400w, assets/images/photos/doctor-care-1900.webp 1900w" sizes="(max-width: 900px) 120vw, 1300px" alt="A doctor listening to an elderly man’s heartbeat, her hand on his shoulder" width="1900" height="1069" loading="lazy" decoding="async"></div>
         </article>
         <article class="step">
           <div class="step-text">
             <h3>Community development</h3>
             <p>Strengthening villages and neighbourhoods, so that communities can grow together.</p>
           </div>
-          <div class="frame step-photo" style="--focus: 88% 50%"><img src="assets/images/photos/women-circle-1800.webp" srcset="assets/images/photos/women-circle-1080.webp 1080w, assets/images/photos/women-circle-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="Village women sitting in a circle in a field, talking" width="1600" height="1067" loading="lazy"></div>
+          <div class="frame step-photo" style="--focus: 88% 50%"><img src="assets/images/photos/women-circle-1800.webp" srcset="assets/images/photos/women-circle-1080.webp 1080w, assets/images/photos/women-circle-1400.webp 1400w, assets/images/photos/women-circle-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="Village women sitting in a circle in a field, talking" width="1600" height="1067" loading="lazy" decoding="async"></div>
         </article>
         <article class="step">
           <div class="step-text">
             <h3>Support for the needy</h3>
             <p>Standing beside the underprivileged with support, dignity and opportunities to rise.</p>
           </div>
-          <div class="frame step-photo" style="--focus: 47% 50%"><img src="assets/images/photos/serving-food-1800.webp" srcset="assets/images/photos/serving-food-1080.webp 1080w, assets/images/photos/serving-food-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="A woman serving a meal to farm workers seated in a field" width="1600" height="1067" loading="lazy"></div>
+          <div class="frame step-photo" style="--focus: 47% 50%"><img src="assets/images/photos/serving-food-1800.webp" srcset="assets/images/photos/serving-food-1080.webp 1080w, assets/images/photos/serving-food-1400.webp 1400w, assets/images/photos/serving-food-1800.webp 1800w" sizes="(max-width: 900px) 90vw, 700px" alt="A woman serving a meal to farm workers seated in a field" width="1600" height="1067" loading="lazy" decoding="async"></div>
         </article>
       </div>
     </div>
@@ -179,25 +181,25 @@
       <h2 class="section-title">Our leadership</h2>
       <div class="team">
         <article class="member">
-          <div class="portrait"><img src="assets/images/team/ramesh.webp" alt="Shri Ramesh Singh Kushwaha" width="700" height="860" loading="lazy"></div>
+          <div class="portrait"><img src="assets/images/team/ramesh.webp" alt="Shri Ramesh Singh Kushwaha" width="700" height="860" loading="lazy" decoding="async"></div>
           <h3>Shri Ramesh Singh Kushwaha</h3>
           <p class="member-role">President</p>
           <p class="member-note">Guiding the Foundation with a vision of service, compassion and social responsibility.</p>
         </article>
         <article class="member">
-          <div class="portrait"><img src="assets/images/team/vijaylakshmi.webp" alt="Smt. Vijaylakshmi Devi" width="700" height="860" loading="lazy"></div>
+          <div class="portrait"><img src="assets/images/team/vijaylakshmi.webp" alt="Smt. Vijaylakshmi Devi" width="700" height="860" loading="lazy" decoding="async"></div>
           <h3>Smt.&nbsp;Vijaylakshmi Devi</h3>
           <p class="member-role">Vice President</p>
           <p class="member-note">Working towards a more empowered, educated, healthy and inclusive society.</p>
         </article>
         <article class="member">
-          <div class="portrait"><img src="assets/images/team/kunal.webp" alt="Mr. Kunal Singh Kushwaha" width="700" height="860" loading="lazy"></div>
+          <div class="portrait"><img src="assets/images/team/kunal.webp" alt="Mr. Kunal Singh Kushwaha" width="700" height="860" loading="lazy" decoding="async"></div>
           <h3>Mr. Kunal Singh Kushwaha</h3>
           <p class="member-role">Chairman</p>
           <p class="member-note">Leading with a vision to empower lives and build a compassionate society.</p>
         </article>
         <article class="member">
-          <div class="portrait"><img src="assets/images/team/jagriti.webp" alt="Ms. Jagriti Sneha" width="700" height="860" loading="lazy"></div>
+          <div class="portrait"><img src="assets/images/team/jagriti.webp" alt="Ms. Jagriti Sneha" width="700" height="860" loading="lazy" decoding="async"></div>
           <h3>Ms. Jagriti Sneha</h3>
           <p class="member-role">Treasurer</p>
           <p class="member-note">Bringing dedication and compassion to the mission of a better, kinder society.</p>
@@ -208,7 +210,7 @@
 
   <section class="join" id="get-involved">
     <div class="join-scene">
-      <div class="join-photo"><img src="assets/images/photos/walking-together-1600.webp" srcset="assets/images/photos/walking-together-1080.webp 1080w, assets/images/photos/walking-together-1600.webp 1600w, assets/images/photos/walking-together-2400.webp 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy"></div>
+      <div class="join-photo"><img src="assets/images/photos/walking-together-1600.webp" srcset="assets/images/photos/walking-together-1080.webp 1080w, assets/images/photos/walking-together-1600.webp 1600w, assets/images/photos/walking-together-2400.webp 2400w" sizes="100vw" alt="" width="2400" height="1600" loading="lazy" decoding="async"></div>
       <div class="wrap join-copy">
         <h2>
           <span class="hindi" lang="hi">आइए, साथ चलें</span>
@@ -289,7 +291,7 @@
   <div class="wrap">
     <div class="footer-row">
       <div class="footer-brand">
-        <img src="assets/images/logo.jpg" alt="Vijay Laxmi Foundation logo" width="72" height="72" loading="lazy">
+        <img src="assets/images/logo-160.webp" alt="Vijay Laxmi Foundation logo" width="72" height="72" loading="lazy" decoding="async">
         <p>Together for a better tomorrow.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
@@ -311,7 +313,7 @@
         <li><a href="https://wa.me/917672826016" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></a></li>
       </ul>
     </div>
-    <p class="footer-credit">Website designed and developed by <a href="https://www.sahro.in/" target="_blank" rel="noopener">Sahro Private Limited</a>. Website design © 2026 Sahro Private Limited.</p>
+    <p class="footer-credit">Website designed and developed by <a href="https://www.sahro.in/" target="_blank" rel="noopener">SAHRO Private Limited</a></p>
   </div>
 </footer>
 
@@ -323,6 +325,6 @@
   <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
 </svg>
 
-<script src="assets/js/main.js?v=22"></script>
+<script src="assets/js/main.js?v=23"></script>
 </body>
 </html>
